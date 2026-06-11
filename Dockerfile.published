@@ -1,0 +1,11 @@
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+
+WORKDIR /App
+
+COPY . .
+
+ENV ASPNETCORE_URLS=http://+:80
+
+EXPOSE 80
+
+ENTRYPOINT ["dotnet", "api.makebe.vitrine.dll"]
