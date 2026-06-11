@@ -8,13 +8,13 @@ stages:
 
 build:
   stage: build
-  image: mcr.microsoft.com/dotnet/sdk:10.0
+  image: mcr.microsoft.com/dotnet/sdk:8.0
 
   script:
-    - dotnet clean api.makebe.vitrine/api.makebe.vitrine.csproj
-    - dotnet restore api.makebe.vitrine/api.makebe.vitrine.csproj
+    - dotnet clean src/api.makebe.vitrine/api.makebe.vitrine.csproj
+    - dotnet restore src/api.makebe.vitrine/api.makebe.vitrine.csproj
     - rm -rf published
-    - dotnet publish api.makebe.vitrine/api.makebe.vitrine.csproj -c Release -o published
+    - dotnet publish src/api.makebe.vitrine/api.makebe.vitrine.csproj -c Release -o published
     - ls -la published
 
   tags:
