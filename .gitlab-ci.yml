@@ -11,17 +11,11 @@ build:
   image: mcr.microsoft.com/dotnet/sdk:10.0
 
   script:
-    - echo "Diretório atual:"
-    - pwd
-
-    - echo "Arquivos na raiz:"
-    - ls -la
-
-    - echo "Procurando projetos..."
-    - find . -name "*.csproj"
-
-    - echo "Procurando solutions..."
-    - find . -name "*.sln"
+    - dotnet clean src/api.makebe.vitrine/api.makebe.vitrine.csproj
+    - dotnet restore src/api.makebe.vitrine/api.makebe.vitrine.csproj
+    - rm -rf published
+    - dotnet publish src/api.makebe.vitrine/api.makebe.vitrine.csproj -c Release -o published
+    - ls -la published
 
   tags:
     - docker
