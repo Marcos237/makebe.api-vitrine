@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="api.makebe.vitrine/api.makebe.vitrine.csproj" />
+  <Project Path="api.makebe.vitrine.Application/api.makebe.vitrine.Application.csproj" />
+  <Project Path="api.makebe.vitrine.Domain/api.makebe.vitrine.Domain.csproj" />
+  <Project Path="api.makebe.vitrine.Infrastructure/api.makebe.vitrine.Infrastructure.csproj" />
+  <Project Path="api.makebe.vitrine.DependencyInjection/api.makebe.vitrine.DependencyInjection.csproj" />
+  <Project Path="api.makebe.vitrine.CrossCutting.Shared/api.makebe.vitrine.CrossCutting.Shared.csproj" />
+</Solution>

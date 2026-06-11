@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\\api.makebe.vitrine.Domain\\api.makebe.vitrine.Domain.csproj" />
+    <ProjectReference Include="..\\api.makebe.vitrine.CrossCutting.Shared\\api.makebe.vitrine.CrossCutting.Shared.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>api.makebe.vitrine.Application</RootNamespace>
+    <AssemblyName>api.makebe.vitrine.Application</AssemblyName>
+  </PropertyGroup>
+
+</Project>

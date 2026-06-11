@@ -1,0 +1,6 @@
+@api.makebe.vitrine_HostAddress = http://localhost:5256
+
+GET {{api.makebe.vitrine_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

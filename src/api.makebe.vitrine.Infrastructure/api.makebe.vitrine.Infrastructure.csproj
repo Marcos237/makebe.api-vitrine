@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\\api.makebe.vitrine.Domain\\api.makebe.vitrine.Domain.csproj" />
+    <ProjectReference Include="..\\api.makebe.vitrine.CrossCutting.Shared\\api.makebe.vitrine.CrossCutting.Shared.csproj" />
+    <ProjectReference Include="..\\api.makebe.vitrine.Application\\api.makebe.vitrine.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="lib.makebe.Applications" Version="2.1.0" />
+    <PackageReference Include="lib.makebe.domain" Version="1.2.0" />
+    <PackageReference Include="lib.makebe.Repository" Version="1.3.2" />
+    <PackageReference Include="MassTransit" Version="8.5.2" />
+    <PackageReference Include="MySqlConnector" Version="2.4.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.14.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>api.makebe.vitrine.Infrastructure</RootNamespace>
+    <AssemblyName>api.makebe.vitrine.Infrastructure</AssemblyName>
+  </PropertyGroup>
+
+</Project>
