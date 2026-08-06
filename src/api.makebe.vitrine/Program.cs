@@ -27,6 +27,8 @@ builder.Services.AddControllers(options =>
 builder.Services.AddProjectDependencies(builder.Configuration);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.Configure<ApiSecurityOptions>(
+    builder.Configuration.GetSection(ApiSecurityOptions.SectionName));
 
 builder.Services.AddAuthentication(options =>
 {
@@ -89,10 +91,10 @@ else
 
 app.UseHttpsRedirection();
 app.UseRouting();
+app.UseMiddleware<ApiSecurityMiddleware>();
 app.UseAuthentication();
 app.UseMiddleware<LogResponseMiddleware>();
 app.UseAuthorization();
 app.MapControllers();
 
 app.Run();
-
