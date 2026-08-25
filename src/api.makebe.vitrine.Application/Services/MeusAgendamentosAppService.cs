@@ -15,7 +15,7 @@ public sealed class MeusAgendamentosAppService : IMeusAgendamentosAppService
     public async Task<PaginacaoDto<MeuAgendamentoDto>> PublishMeusAgendamentosAsync(MeusAgendamentosRequestDto request, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         return await _meusAgendamentosEventPublisher.PublishMeusAgendamentosAsync(
             request.UsuarioId,

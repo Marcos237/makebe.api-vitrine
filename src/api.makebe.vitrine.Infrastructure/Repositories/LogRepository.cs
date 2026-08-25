@@ -42,7 +42,7 @@ namespace api.makebesession.infra.crosscutting.infrastructure.Repository
                     : metodo,
                 Mensagem = mensagem,
                 Objeto = JsonConvert.SerializeObject(Modelo),
-                DataCadastro = DateTime.UtcNow,
+                DataCadastro = DateTime.Now,
                 Usuario = usuario,
                 Request = request,
                 CamposValidados = await ValidarObjetos(camposValidados),

@@ -15,7 +15,7 @@ public sealed class ColaboradorProfissionalAppService : IColaboradorProfissional
     public async Task<IEnumerable<ColaboradorProfissionalDto>> PublishColaboradoresProfissionaisAsync(ColaboradorProfissionalRequestDto request, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         return await _colaboradorProfissionalEventPublisher.PublishColaboradoresProfissionaisAsync(request.LojaId, dataEvento, cancellationToken);
     }

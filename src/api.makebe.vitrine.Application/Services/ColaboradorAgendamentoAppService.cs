@@ -15,7 +15,7 @@ public sealed class ColaboradorAgendamentoAppService : IColaboradorAgendamentoAp
     public async Task<IEnumerable<ColaboradorAgendamentoDto>> PublishColaboradorAgendamentoAsync(ColaboradorAgendamentoRequestDto request, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         return await _colaboradorAgendamentoEventPublisher.PublishColaboradorAgendamentoAsync(request.ColaboradorId, dataEvento, cancellationToken);
     }

@@ -15,7 +15,7 @@ public sealed class ColaboradorPortifolioImagemAppService : IColaboradorPortifol
     public async Task<IEnumerable<ColaboradorPortifolioImagemDto>> PublishColaboradorPortifolioImagemAsync(ColaboradorPortifolioImagemRequestDto request, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         return await _colaboradorPortifolioImagemEventPublisher.PublishColaboradorPortifolioImagemAsync(request.Id, dataEvento, cancellationToken);
     }

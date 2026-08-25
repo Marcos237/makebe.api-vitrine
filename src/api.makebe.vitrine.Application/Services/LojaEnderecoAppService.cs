@@ -15,7 +15,7 @@ public sealed class LojaEnderecoAppService : ILojaEnderecoAppService
     public async Task<IEnumerable<LojaEnderecoDto>> PublishLojasEnderecoAsync(LojaEnderecoRequestDto request, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         return await _lojaEnderecoEventPublisher.PublishLojasEnderecoAsync(request.Id, dataEvento, cancellationToken);
     }

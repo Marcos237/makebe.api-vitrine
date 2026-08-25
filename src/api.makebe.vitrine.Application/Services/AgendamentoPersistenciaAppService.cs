@@ -21,7 +21,7 @@ public sealed class AgendamentoPersistenciaAppService : IAgendamentoPersistencia
             request.IdColaborador,
             request.IdUsuario,
             request.DataInicioAgendamento,
-            DateTime.UtcNow,
+            DateTime.Now,
             cancellationToken);
     }
 }

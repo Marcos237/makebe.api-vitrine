@@ -20,7 +20,7 @@ public sealed class PeriodoDisponivelAgendamentoAppService : IPeriodoDisponivelA
             request.CodigoServico,
             request.CodigoColaboradorId,
             request.DataEscolhida,
-            DateTime.UtcNow,
+            DateTime.Now,
             cancellationToken);
     }
 }

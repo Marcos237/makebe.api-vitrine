@@ -18,7 +18,7 @@ namespace api.makebe.vitrine.Application.Services
 
         public async Task<IEnumerable<ItemVitrinePesquisaDto>> PesquisarAsync(string termo, CancellationToken cancellationToken = default)
         {
-            var dataEvento = DateTime.UtcNow;
+            var dataEvento = DateTime.Now;
             var response = await _publisher.PublishPesquisarVitrineAsync(termo ?? string.Empty, dataEvento, cancellationToken);
             return response;
         }

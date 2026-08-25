@@ -17,7 +17,7 @@ public sealed class LojaVitrineAppService : ILojaVitrineAppService
     {
         ArgumentNullException.ThrowIfNull(request);
         var tipo = string.IsNullOrWhiteSpace(request.Tipo) ? LojaConstant.LojaBanner : request.Tipo.Trim();
-        var dataEvento = DateTime.UtcNow;
+        var dataEvento = DateTime.Now;
 
         var response = await  _lojaVitrineEventPublisher.PublishLojasVitrinePublicadasAsync(tipo, dataEvento, cancellationToken);
         return response;
