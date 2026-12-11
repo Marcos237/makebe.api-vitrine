@@ -13,6 +13,7 @@ public class ColaboradorAgendamentoEvent
     public string? DataTerminoAgendamento { get; set; }
     public int IdAgendaSemanaInicio { get; set; }
     public int IdAgendaSemanaFim { get; set; }
+    public IEnumerable<string> DiaBloqueado { get; set; } = Enumerable.Empty<string>();
     public IEnumerable<AgendamentoEvent> Agendamentos { get; set; } = Enumerable.Empty<AgendamentoEvent>();
     public IEnumerable<ServicoEvent> Servicos { get; set; } = Enumerable.Empty<ServicoEvent>();
 }

@@ -13,6 +13,7 @@ public sealed class ColaboradorAgendamentoDto
     public string? DataTerminoAgendamento { get; set; }
     public int IdAgendaSemanaInicio { get; set; }
     public int IdAgendaSemanaFim { get; set; }
+    public IEnumerable<string> DiaBloqueado { get; set; } = Enumerable.Empty<string>();
     public IEnumerable<AgendamentoDTO> Agendamentos { get; set; } = Enumerable.Empty<AgendamentoDTO>();
     public IEnumerable<ServicoDTO> Servicos { get; set; } = Enumerable.Empty<ServicoDTO>();
 }

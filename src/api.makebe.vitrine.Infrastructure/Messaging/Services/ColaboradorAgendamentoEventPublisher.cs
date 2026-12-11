@@ -39,6 +39,7 @@ public sealed class ColaboradorAgendamentoEventPublisher : IColaboradorAgendamen
             DataTerminoAgendamento = item.DataTerminoAgendamento,
             IdAgendaSemanaInicio = item.IdAgendaSemanaInicio,
             IdAgendaSemanaFim = item.IdAgendaSemanaFim,
+            DiaBloqueado = item.DiaBloqueado,
             Agendamentos = item.Agendamentos.Select(agendamento => new AgendamentoDTO
             {
                 Id = agendamento.Id,
