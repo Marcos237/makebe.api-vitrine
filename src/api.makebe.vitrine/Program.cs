@@ -17,6 +17,8 @@ builder.Services.InitializeLibDependencyInjection();
 
 var chave = builder.Configuration["SysKey"] ?? string.Empty;
 var key = Encoding.ASCII.GetBytes(chave);
+var jwtIssuer = builder.Configuration["Jwt:Issuer"];
+var jwtAudience = builder.Configuration["Jwt:Audience"];
 var url = builder.Configuration["urlMakebe"] ?? "https://makebeapp.com.br";
 var urlCompleta = builder.Configuration["urlMakebeCompleta"] ?? "https://www.makebeapp.com.br";
 
@@ -42,8 +44,10 @@ builder.Services.AddAuthentication(options =>
     {
         ValidateIssuerSigningKey = true,
         IssuerSigningKey = new SymmetricSecurityKey(key),
-        ValidateIssuer = false,
-        ValidateAudience = false,
+        ValidateIssuer = true,
+        ValidIssuer = jwtIssuer,
+        ValidateAudience = true,
+        ValidAudience = jwtAudience,
         ValidateLifetime = true,
         ClockSkew = TimeSpan.Zero
     };

@@ -57,8 +57,12 @@ namespace api.makebe.vitrine.applications.Filters.Authorization
             }
 
             var secretKey = ConfigHelper.GetValue("SysKey");
+            var jwtIssuer = ConfigHelper.GetValue("Jwt:Issuer");
+            var jwtAudience = ConfigHelper.GetValue("Jwt:Audience");
 
-            if (string.IsNullOrWhiteSpace(secretKey))
+            if (string.IsNullOrWhiteSpace(secretKey) ||
+                string.IsNullOrWhiteSpace(jwtIssuer) ||
+                string.IsNullOrWhiteSpace(jwtAudience))
             {
                 return false;
             }
@@ -68,8 +72,10 @@ namespace api.makebe.vitrine.applications.Filters.Authorization
             {
                 ValidateIssuerSigningKey = true,
                 IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secretKey)),
-                ValidateIssuer = false,
-                ValidateAudience = false,
+                ValidateIssuer = true,
+                ValidIssuer = jwtIssuer,
+                ValidateAudience = true,
+                ValidAudience = jwtAudience,
                 ValidateLifetime = true,
                 RequireExpirationTime = true,
                 ClockSkew = TimeSpan.Zero
