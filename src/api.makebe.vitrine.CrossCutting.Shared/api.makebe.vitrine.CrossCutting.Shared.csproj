@@ -14,7 +14,7 @@
 
   <ItemGroup>
     <PackageReference Include="lib.makebe.Applications" Version="2.1.0" />
-    <PackageReference Include="lib.makebe.domain" Version="1.2.0" />
+    <PackageReference Include="lib.makebe.domain" Version="1.2.1" />
   </ItemGroup>
 
 </Project>

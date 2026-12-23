@@ -1,6 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <PackageReference Include="lib.makebe.domain" Version="1.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\\api.makebe.vitrine.Domain\\api.makebe.vitrine.Domain.csproj" />
     <ProjectReference Include="..\\api.makebe.vitrine.CrossCutting.Shared\\api.makebe.vitrine.CrossCutting.Shared.csproj" />
   </ItemGroup>
